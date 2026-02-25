@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="book.xsl"?>
+<bookdetails>
+<book>
+<title>John Smith</title>
+<author>xml fundamentals</author>
+<ISBN>22</ISBN>
+<publisher>tech press</publisher>
+<price>450</price>
+<edition>1</edition>
+</book>
+<book>
+<title>Alice Brown</title>
+<author>Web Technolog</author>
+<ISBN>23</ISBN>
+<publisher>Learning Publications</publisher>
+<price>550</price>
+<edition>3</edition>
+</book>
+<book>
+<title>Michael Lee</title>
+<author>HTML and CSS Guide</author>
+<ISBN>22</ISBN>
+<publisher>Code World</publisher>
+<price>600</price>
+<edition>2</edition>
+</book>
+<book>
+<title>Sarah Wilson</title>
+<author>JavaScript Basics</author>
+<ISBN>21</ISBN>
+<publisher>Tech Books</publisher>
+<price>550</price>
+<edition>4</edition>
+</book>
+</bookdetails>
